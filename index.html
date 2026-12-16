@@ -1,0 +1,106 @@
+<!doctype html>
+<!-- © 2026 Thresoph. Licensed under UPL-1.0. -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2000 字符游戏集 · Thresoph</title>
+<meta name="description" content="把一款游戏装进一行不超过 2000 个字符的地址里。在线游玩，或复制到浏览器地址栏，离线也能玩。">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#fff1d8;--mute:#d1bfd2;--peach:#ff996e;--line:#503f56}
+body{margin:0;background:#211b29;color:var(--ink);font:16px/1.7 system-ui,sans-serif}
+main{width:min(880px,90vw);margin:auto}
+header,footer,.actions,header span{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between;font-size:14px}
+header{padding:26px 0;border-bottom:1px solid var(--line);font-weight:600}
+header svg{width:26px;height:26px}
+a{color:inherit;text-underline-offset:5px;text-decoration-color:#91798c}
+a:hover{color:var(--peach)}
+a:focus-visible{outline:3px solid var(--peach);outline-offset:5px}
+header a,footer a{color:var(--mute);text-decoration:none}
+h1{margin:clamp(34px,7vw,68px) 0 12px;font-size:clamp(31px,6.7vw,56px);letter-spacing:-.04em;line-height:1.15}
+h1 span{color:var(--peach);font-variant-numeric:tabular-nums}
+p{margin:0;color:var(--mute);text-wrap:pretty}
+article{display:grid;grid-template-columns:1.05fr 1fr;overflow:hidden;border:1px solid #594461;border-radius:18px;background:#312739;margin-top:36px}
+.art{width:100%;height:100%;min-height:286px;display:block}
+.info{padding:32px 24px 35px 36px;align-self:center}
+h2{margin:0 0 10px;font-size:30px;line-height:1.35}
+.info p{max-width:23em}
+.actions{gap:24px;margin-top:27px;font-size:14px}
+.play{display:inline-flex;align-items:center;gap:10px;background:var(--peach);color:#2b1e29;font-size:16px;font-weight:700;text-decoration:none;padding:10px 19px;border-radius:8px}
+.play:hover{background:#ffb490;color:#2b1e29}
+footer{margin:35px 0;color:#bca9c0;font-size:13px}
+@media(max-width:700px){
+main{width:min(92vw,460px)}header{padding:19px 0}article{grid-template-columns:1fr;margin-top:25px}.art{grid-row:1;min-height:0;aspect-ratio:2/1;height:auto}.info{padding:23px}.actions{gap:18px;margin-top:21px}.play{padding:10px 15px}h2{font-size:25px}footer{margin:24px 0}p{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<span><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="#ff996e"/><g fill="#2b1e29"><circle cx="8" cy="8" r="2.4"/><circle cx="14" cy="14" r="2.4"/><circle cx="20" cy="20" r="2.4"/></g></svg>Thresoph</span>
+<a href="https://github.com/Thresoph-the-Hermit/2000-char-games">GitHub ↗</a>
+</header>
+<h1><span>2000</span> 字符游戏集</h1>
+<p>每款游戏都藏在一行地址里。点开就能玩，也可以复制到浏览器地址栏，离线再玩。</p>
+<!-- 每款游戏对应一篇 article，所有本地链接均相对于仓库根目录。 -->
+<article>
+<div class="info">
+<h2>铸骰地牢</h2>
+<p>三颗骰子，十四层地牢。用两颗骰子进攻和防守，留一颗给下一回合。每过一层，强化骰面，或换一颗新骰子。</p>
+<div class="actions">
+<a class="play" href="./dice-dungeon/index.html"><svg viewBox="0 0 14 16" width="12" height="14" aria-hidden="true"><path fill="currentColor" d="M1 1L13 8 1 15Z"/></svg>开始游戏</a>
+<a href="./dice-dungeon/game.txt">查看原文</a>
+</div>
+</div>
+<svg class="art" viewBox="0 0 440 310" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="door"><stop stop-color="#bd574b"/><stop offset=".68" stop-color="#673448"/><stop offset="1" stop-color="#302033"/></radialGradient>
+  <radialGradient id="glow"><stop stop-color="#ff8958" stop-opacity=".52"/><stop offset="1" stop-color="#ff8958" stop-opacity="0"/></radialGradient>
+  <linearGradient id="facets" x2=".18" y2="1"><stop stop-color="#ffe29a"/><stop offset="1" stop-color="#ec6f47"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#312739"/><stop offset="1" stop-color="#312739" stop-opacity="0"/></linearGradient>
+  <pattern width="90" height="56" patternUnits="userSpaceOnUse" id="stone"><path stroke="#4b354c" stroke-width="2" fill="none" d="M0 0h90M0 28h90M20 0v28m45 0v28"/></pattern>
+  <g id="pillar">
+    <path fill="#22192e" d="M68 0h52v245H68z"/>
+    <path fill="#513951" d="M69 0h41v245H69z"/>
+    <path fill="#3e2d45" d="M71 0h16v245H71z"/>
+    <path fill="#ae6360" d="M110 0h4v241h-4z"/>
+    <path fill="#281e33" d="M58 57h67v22H58zM62 219h61v17H62zm-7 17h72v18H55z"/>
+    <path fill="#71506b" d="M58 57h67v6H58zM62 219h61v4H62zm-7 17h72v4H55z"/>
+    <circle cx="95" cy="159" r="69" fill="url(#glow)"/>
+    <path fill="#271b30" d="M81 166h28l-8 10H90l-7 20-5-3 9-19z"/>
+    <path fill="#ff9259" d="M93 166q-10-4-5-18l4 5q-1-13 6-21-1 10 5 18 6 12-7 16z"/>
+    <path fill="#fff2b3" d="M95 166q-6-7 2-14 6 9-2 14z"/>
+  </g>
+  <path id="star" fill="#ffe8ab" d="M0-8 2-2 7 0 2 2 0 8-2 2-7 0-2-2Z"/>
+</defs>
+<rect width="440" height="310" fill="#392a42"/><rect width="440" height="310" fill="url(#stone)"/>
+<path fill="url(#door)" stroke="#22192e" stroke-width="15" d="M135 242V114a95 95 0 0 1 190 0v128z"/>
+<path fill="none" stroke="#865263" stroke-width="5" d="M139 240V114a91 91 0 0 1 182 0v126"/>
+<path fill="#42283b" d="M211 10h38l-5 33h-28z"/>
+<path fill="#e08a67" d="M230 14l6 11-6 11-6-11z"/>
+<path fill="#241b30" d="M0 231h440v79H0z"/>
+<use href="#pillar"/><use href="#pillar" transform="translate(460) scale(-1 1)"/>
+<g fill="#35253d" stroke="#674053" stroke-width="1.5">
+<path d="M162 211h136v19H162zM142 230h176v21H142zM116 251h228v24H116zM84 275h292v28H84z"/>
+</g>
+<path fill="#985362" d="M171 205h118l9 6H162zM152 223h156l10 7H142zM129 243h202l13 8H116zM101 265h258l17 10H84z"/>
+<ellipse cx="230" cy="208" rx="37" ry="4" fill="#452537"/>
+<g fill="#ffad74"><circle cx="178" cy="83" r="2"/><circle cx="155" cy="155" r="1.8"/><circle cx="296" cy="109" r="2"/><circle cx="262" cy="187" r="1.8"/><circle cx="213" cy="58" r="2"/></g>
+<use href="#star" x="279" y="71"/><use href="#star" x="172" y="182"/><use href="#star" x="309" y="170"/>
+<g stroke="#49263b" stroke-width="3" stroke-linejoin="round">
+<path d="M230 65 284 96V157L230 188 176 157V96Z" fill="url(#facets)"/>
+<path d="M230 65 195 145 176 96Z" fill="#ffd581"/><path d="M230 65 265 145 284 96Z" fill="#f9a25c"/>
+<path d="M195 145 176 157 230 188 284 157 265 145Z" fill="#ec6e4e"/>
+<path d="M195 145 230 188 265 145Z" fill="#ffad61"/>
+<path d="M176 96 230 65 284 96 230 86Z" fill="#ffe9ae"/>
+<path d="M195 145 230 86 265 145Z" fill="#ffdfa0"/>
+</g>
+<text x="230" y="136" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="bold" fill="#48263c">99</text>
+<rect width="82" height="310" fill="url(#shade)"/>
+</svg>
+</article>
+<footer><span>© 2026 Thresoph</span><a href="https://oss.oracle.com/licenses/upl/">UPL-1.0</a></footer>
+</main>
+</body>
+</html>
